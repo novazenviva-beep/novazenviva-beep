@@ -1,16 +1,32 @@
-## Hi there 👋
+# Nova Zen
 
-<!--
-**novazenviva-beep/novazenviva-beep** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Self-taught developer building AI tools.
 
-Here are some ideas to get you started:
+I work on AI evaluation, LLM tooling, TypeScript, Python, and full-stack web.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm working on
+
+I'm building [LogicIQ](https://github.com/novazenviva-beep/LogicIQ), a web app that grades, compares, and explains LLM responses against a customizable rubric.
+
+## Tech stack
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Full-stack web](https://img.shields.io/badge/Full--stack_web-0F172A?style=flat-square)
+
+## Featured project
+
+<table>
+  <tr>
+    <td>
+      <strong><a href="https://github.com/novazenviva-beep/LogicIQ">LogicIQ</a></strong><br />
+      Grades, compares, and explains LLM responses against a customizable rubric: accuracy, helpfulness, completeness, clarity, safety, and instruction-following. Includes an LLM-as-judge mode and a no-key demo mode.<br /><br />
+      <strong>Status:</strong> In development<br />
+      <strong>Live demo:</strong> coming soon<br /><br />
+      <a href="https://github.com/novazenviva-beep/LogicIQ">View on GitHub</a>
+    </td>
+  </tr>
+</table>
+
+## Contact
+
+- GitHub: [@novazenviva-beep](https://github.com/novazenviva-beep)
+- X: [@NovaZen914442](https://x.com/NovaZen914442)
