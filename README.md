@@ -6,7 +6,7 @@ I work on AI evaluation, LLM tooling, TypeScript, Python, and full-stack web.
 
 ## What I'm working on
 
-I'm building [LogicIQ](https://github.com/novazenviva-beep/LogicIQ), a web app that grades, compares, and explains LLM responses against a customizable rubric.
+I'm building [LogicIQ](https://github.com/novazenviva-beep/LogicIQ), a web app that grades, compares, and explains LLM responses against a customizable rubric. A defensive prompt-injection test suite, [prompt-injection-suite](https://github.com/novazenviva-beep/prompt-injection-suite), is also in progress.
 
 ## Tech stack
 
