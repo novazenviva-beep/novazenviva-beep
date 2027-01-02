@@ -6,7 +6,7 @@ I work on AI evaluation, LLM tooling, TypeScript, Python, and full-stack web.
 
 ## What I'm working on
 
-I'm building [LogicIQ](https://github.com/novazenviva-beep/LogicIQ), a web app that grades, compares, and explains LLM responses against a customizable rubric. A defensive prompt-injection test suite, [prompt-injection-suite](https://github.com/novazenviva-beep/prompt-injection-suite), is also in progress.
+I'm building [LogicIQ](https://github.com/novazenviva-beep/LogicIQ), a web app that grades, compares, and explains LLM responses against a customizable rubric.
 
 ## Tech stack
 
@@ -30,6 +30,14 @@ I'm building [LogicIQ](https://github.com/novazenviva-beep/LogicIQ), a web app t
       A small, standard-library Python runtime around Grok. It adds a written spec (AGENT_SPEC v3.1), a Tier 2 approval gate for risky tool calls, a validated STATE_PATCH write path with optimistic locking, secret redaction, and an append-only eval log. Playbook rules activate only after two passed runs. 24 tests; CI on Python 3.10–3.12.<br /><br />
       <strong>Status:</strong> Early-stage solo project<br /><br />
       <a href="https://github.com/novazenviva-beep/grok-agent">View on GitHub</a>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <strong><a href="https://github.com/novazenviva-beep/prompt-injection-suite">prompt-injection-suite</a></strong><br />
+      A defensive Python package and <code>pis</code> CLI that runs 51 benign canary test cases across 7 categories (direct and indirect injection, system-prompt extraction, tool misuse, persona jailbreaks, encoding/obfuscation, multi-turn escalation) against OpenAI-compatible endpoints like Grok. It uses deterministic detectors, an optional LLM-judge mode, and JSON/Markdown/HTML resistance reports. 38 tests; CI on Python 3.10–3.12.<br /><br />
+      <strong>Status:</strong> Early-stage solo project<br /><br />
+      <a href="https://github.com/novazenviva-beep/prompt-injection-suite">View on GitHub</a>
     </td>
   </tr>
 </table>
